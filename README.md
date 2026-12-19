@@ -1,4 +1,4 @@
-# ISC2 CCSP Study Guide, Cloud Data Lifecycle & Quick-Reference Notes
+# ISC2 CCSP Study Guide & Quick-Reference Notes
 
 Concise, practitioner-written study notes, refreshed 6-domain weights, Cloud Data Lifecycle summaries, and shared responsibility tables for the **ISC2 CCSP (Certified Cloud Security Professional)** certification.
 
